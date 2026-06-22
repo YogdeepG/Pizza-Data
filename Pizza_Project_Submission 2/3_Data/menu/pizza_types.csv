@@ -1,0 +1,13 @@
+pizza_type_id,name,category,ingredients
+classic_dlx,The Classic Deluxe Pizza,Classic,"Pepperoni, Mushrooms, Red Onions, Red Peppers, Bacon"
+hawaiian,The Hawaiian Pizza,Classic,"Sliced Ham, Pineapple, Mozzarella Cheese"
+pepperoni,The Pepperoni Pizza,Classic,"Mozzarella Cheese, Pepperoni"
+bbq_ckn,The Barbecue Chicken Pizza,Chicken,"Barbecued Chicken, Red Peppers, Green Peppers, Tomatoes, Red Onions, Barbecue Sauce"
+thai_ckn,The Thai Chicken Pizza,Chicken,"Chicken, Pineapple, Tomatoes, Red Peppers, Thai Sweet Chilli Sauce"
+cali_ckn,The California Chicken Pizza,Chicken,"Chicken, Artichoke, Spinach, Garlic, Jalapeno Peppers, Fontina Cheese, Gouda Cheese"
+five_cheese,The Five Cheese Pizza,Veggie,"Mozzarella, Provolone, Smoked Gouda, Romano, Blue Cheese, Garlic"
+four_cheese,The Four Cheese Pizza,Veggie,"Ricotta, Gorgonzola Piccante, Mozzarella, Parmigiano Reggiano, Garlic"
+mexicana,The Mexicana Pizza,Veggie,"Tomatoes, Red Peppers, Jalapeno Peppers, Red Onions, Cilantro, Corn, Cheese"
+spicy_ital,The Spicy Italian Pizza,Supreme,"Capocollo, Tomatoes, Goat Cheese, Artichokes, Peppers, Garlic"
+ital_supr,The Italian Supreme Pizza,Supreme,"Calabrese Salami, Capocollo, Tomatoes, Red Onions, Green Olives, Garlic"
+greek,The Greek Pizza,Supreme,"Kalamata Olives, Feta Cheese, Tomatoes, Garlic, Beef Chuck Roast, Red Onions"

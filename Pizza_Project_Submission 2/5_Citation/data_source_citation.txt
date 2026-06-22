@@ -1,0 +1,14 @@
+DATA SOURCE & CITATION
+----------------------
+Base dataset structure: "Pizza Place Sales", Maven Analytics Data Playground.
+https://mavenanalytics.io/data-playground/pizza-place-sales
+
+The order/menu data follows this dataset's schema. Per the assignment's exception
+("generating data can be done based on the used dataset/data source"), additional
+order records (new_orders.csv / new_order_details.csv) were generated based on the
+same structure to test automatic dashboard updates.
+
+SOURCE SPLIT
+------------
+Database source     : menu/pizzas.csv, menu/pizza_types.csv  -> loaded as catalog (DB) tables
+Object store source : orders/, order_details/ folders        -> read as files from a Volume

@@ -1,0 +1,15 @@
+AI PROMPTS USED DURING PROJECT DEVELOPMENT
+Project: Pizza Sales — Medallion Pipeline (Databricks)
+Tool: Claude
+
+--- Prompt 1 ---
+Explain the final project requirements and help me choose a small, citable dataset
+with a database source and an object-store source for two business objectives.
+
+--- Prompt 2 ---
+Generate a pizza sales dataset (menu + orders) based on the Maven "Pizza Place Sales"
+structure, and write a Databricks Medallion (bronze/silver/gold) PySpark pipeline that
+combines the two sources and outputs: (1) best-selling pizzas, (2) revenue by day of week.
+
+--- Prompt 3 ---
+(add any further prompts you used here as you go)
